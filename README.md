@@ -72,8 +72,22 @@ terms. https://www.reaper.fm/reaplugs/
 ## Where to get SpiritFone
 
 Go to the **Releases** page of this repository and download
-`SpiritFone-Setup-1.0.2.exe`. Run it and follow the installer.
-https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.2
+`SpiritFone-Setup-1.0.3.exe`. Run it and follow the installer.
+https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.3
+
+### What is new in v1.0.3
+
+- **Mute.** A **Mute** button at the right-hand end of the OUTPUT header, and
+  the shortcut **Ctrl+Alt+M**, silence the sound sent to your speakers or
+  headphones without stopping SpiritFone. Recordings still contain the sound.
+  Mute is not saved in presets; SpiritFone always starts unmuted.
+- **Mic Only.** A checkbox under Start Recording. When ticked, a recording
+  saves only what the default microphone hears (the speakers' sound plus you
+  talking). No internal recording is made. Ticking it also turns on Microphone
+  Access.
+- **12-hour clock.** The time markers inside the recordings now show the clock
+  time with AM or PM, for example `0:00:15 @ 2:35:42 PM`.
+- The User Guide has been updated for these changes.
 
 ## Credits
 
