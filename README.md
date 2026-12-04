@@ -72,22 +72,20 @@ terms. https://www.reaper.fm/reaplugs/
 ## Where to get SpiritFone
 
 Go to the **Releases** page of this repository and download
-`SpiritFone-Setup-1.0.3.exe`. Run it and follow the installer.
-https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.3
+`SpiritFone-Setup-1.0.4.exe`. Run it and follow the installer.
+https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.4
 
-### What is new in v1.0.3
+### What is new in v1.0.4
 
-- **Mute.** A **Mute** button at the right-hand end of the OUTPUT header, and
-  the shortcut **Ctrl+Alt+M**, silence the sound sent to your speakers or
-  headphones without stopping SpiritFone. Recordings still contain the sound.
-  Mute is not saved in presets; SpiritFone always starts unmuted.
-- **Mic Only.** A checkbox under Start Recording. When ticked, a recording
-  saves only what the default microphone hears (the speakers' sound plus you
-  talking). No internal recording is made. Ticking it also turns on Microphone
-  Access.
-- **12-hour clock.** The time markers inside the recordings now show the clock
-  time with AM or PM, for example `0:00:15 @ 2:35:42 PM`.
-- The User Guide has been updated for these changes.
+- **SpiritFone Preset Compare.** A separate program, installed next to
+  SpiritFone and opened from the Start menu, that shows the differences between
+  two or more presets. The first preset you add is the reference, and the
+  settings that differ from it are highlighted. ReaEQ, ReaFIR and the LSP
+  plugins are listed setting by setting. **Export CSV...** saves the table for a
+  spreadsheet. Preset Compare only reads presets; it never changes them.
+- **Update messages.** The update messages in the left sidebar no longer get
+  cut off.
+- The User Guide has a new section, **Comparing presets**.
 
 ## Credits
 
