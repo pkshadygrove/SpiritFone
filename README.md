@@ -1,6 +1,6 @@
 <meta name="google-site-verification" content="1XRTM7wCfx4QrlSGQ3EKB2bu7k3_25TyJtZ-U3B2Lw0" />
 
-SpiritFone is a free WINDOWS program (NOT FOR ANDROID) for ITC / EVP research. It is free of charge and will remain so. 
+SpiritFone is a free WINDOWS program (NOT FOR ANDROID OR IOS) for ITC / EVP research. It is free of charge and will remain so. 
 
 This project has been a long and arduous process, but it has finally come to fruition. Now everyone can listen to Spirit in real time - no radio, no pre-recorded audio, no estes method, none of that is required with SpiritFone. Just install it and listen to them speak. Even converse with them (but PLEASE be respectful). Then tweak the settings as you wish. Create your own presets, share them with others. If you mess it up, then just re-apply the SpiritFoneDefault preset. 
 
