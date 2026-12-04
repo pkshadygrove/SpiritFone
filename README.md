@@ -6,7 +6,7 @@ This project has been a long and arduous process, but it has finally come to fru
 
 Enjoy!
 
-THIS PROGRAM IS FOR WINDOWS ONLY. IT IS NOT FOR ANDROID.
+THIS PROGRAM IS FOR WINDOWS ONLY. IT IS NOT FOR ANDROID OR IOS.
 
 <img width="1910" height="1150" alt="Screenshot 2026-11-04 105747" src="https://github.com/user-attachments/assets/fe86492b-3715-47dc-a233-f2e01b7580b8" />
 
