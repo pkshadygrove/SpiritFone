@@ -39,15 +39,15 @@ existing terms and conditions.
 SpiritFone includes, or works with, the software below. All names and
 trademarks belong to their owners.
 
-**LSP Plugins (included).** The Multiband Expander and Multiband Compressor in
-the Vocal Lift card come from LSP Plugins version 1.2.35 by the Linux Studio
+**LSP Plugins (included).** The Multiband Expander, Multiband Compressor and Parametric Equalizer
+in the Vocal Lift card come from LSP Plugins version 1.2.35 by the Linux Studio
 Plugins Project, built unmodified for Windows 64-bit into `lsp-plugins.dll`
 (only the list of plug-ins to build was shortened). LSP Plugins is licensed
 under the GNU Lesser General Public License version 3 (LGPLv3). The complete
 source code is in this repository's `LSP-Plugins` folder; the license texts
 and the build file are also installed with SpiritFone. SpiritFone loads `lsp-plugins.dll` from
 its own folder, and you may replace it with your own build that provides the
-same two plug-ins. https://lsp-plug.in/ , https://github.com/lsp-plugins/
+same three plug-ins. https://lsp-plug.in/ , https://github.com/lsp-plugins/
 
 **Voxengo SPAN (included).** SPAN.dll is copyright Voxengo (Aleksey Vaneev).
 It is redistributed unmodified with Voxengo's written permission, on the
@@ -72,20 +72,18 @@ terms. https://www.reaper.fm/reaplugs/
 ## Where to get SpiritFone
 
 Go to the **Releases** page of this repository and download
-`SpiritFone-Setup-1.0.4.exe`. Run it and follow the installer.
-https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.4
+`SpiritFone-Setup-1.0.5.exe`. Run it and follow the installer.
+https://github.com/pkshadygrove/SpiritFone/releases/tag/v1.0.5
 
-### What is new in v1.0.4
+### What is new in v1.0.5
 
-- **SpiritFone Preset Compare.** A separate program, installed next to
-  SpiritFone and opened from the Start menu, that shows the differences between
-  two or more presets. The first preset you add is the reference, and the
-  settings that differ from it are highlighted. ReaEQ, ReaFIR and the LSP
-  plugins are listed setting by setting. **Export CSV...** saves the table for a
-  spreadsheet. Preset Compare only reads presets; it never changes them.
-- **Update messages.** The update messages in the left sidebar no longer get
-  cut off.
-- The User Guide has a new section, **Comparing presets**.
+- **LSP Equalizer.** The Vocal Lift card now has an **LSP Equalizer On** switch
+  and a **Show LSP Equalizer** button. It is a 32-band parametric equalizer from
+  LSP Plugins. It is off at every start, and it works last in the card, after
+  the Expander and Compressor.
+- **Preset Compare** now lists the LSP Equalizer's settings too.
+- The User Guide and the credits name the LSP Equalizer. The window title and
+  the guide now say 1.0.5.
 
 ## Credits
 
