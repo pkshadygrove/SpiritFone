@@ -1,9 +1,9 @@
 LSP Plugins -- notice
 =====================
 
-SpiritFone's Vocal Lift card can use two processors from the LSP Plugins
-collection (Linux Studio Plugins Project): the Multiband Expander and the
-Multiband Compressor. They are in the file lsp-plugins.dll, which is
+SpiritFone's Vocal Lift card can use three processors from the LSP Plugins
+collection (Linux Studio Plugins Project): the Multiband Expander, the
+Multiband Compressor and the Parametric Equalizer. They are in the file lsp-plugins.dll, which is
 installed in the same folder as SpiritFone.exe. This is LSP Plugins version
 1.2.35, built from the unmodified source code for Windows 64-bit. Only the
 list of plug-ins to build was shortened (see plugins.mk.SpiritFone-build).
@@ -23,6 +23,6 @@ https://lsp-plug.in/ and its code is at https://github.com/lsp-plugins/
 
 SpiritFone loads lsp-plugins.dll from its own folder at run time. You may
 replace that file with your own build of LSP Plugins that provides the
-same two plug-ins.
+same three plug-ins.
 
 All names and trademarks belong to their owners.
